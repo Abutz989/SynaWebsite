@@ -55,13 +55,13 @@ Retain original artwork in its source location. These are compressed delivery de
 
 1. Edit and finalize English in `assets/i18n/en.js`.
 2. Translate the finalized English into `assets/i18n/he.js`, retaining identical keys and semantic scope.
-3. Run `node scripts/render-content.mjs` to refresh the full English HTML baseline and content-based CSS/script version strings.
+3. Run `node scripts/render-content.mjs` to refresh the static English and Hebrew pages and content-based CSS/script version strings.
 4. Run `node scripts/check-site.mjs`.
 5. Review both languages at narrow, tablet, and desktop widths, including contact links and image descriptions.
 
-Do not edit old `*.before-messaging-v1.js` snapshots as active copy. They are historical files and are not loaded by the page. Keep markup in translation values only for fields bound with `data-i18n-html`; ordinary strings use `textContent`. Do not nest another bound element inside a bound text element. The fallback renderer intentionally supports this simple markup convention.
+Do not edit old `*.before-messaging-v1.js` snapshots as active copy. They are historical files and are not loaded by the page. Keep markup in translation values only for fields bound with `data-i18n-html`; ordinary strings are HTML-escaped. Do not nest another bound element inside a bound text element. The static renderer intentionally supports this simple markup convention.
 
-English is the initial language. The selected language is saved locally when storage is available. Hebrew sets both `lang="he"` and `dir="rtl"`; layout uses logical spacing, text follows reading direction, and directional link arrows mirror. Phone numbers and email addresses retain LTR direction. No-JavaScript visitors receive complete English text and working standard links; inactive language controls are hidden.
+English is served at `/` and Hebrew at `/he/`. Language links work without JavaScript. Hebrew sets both `lang="he"` and `dir="rtl"`; layout uses logical spacing, text follows reading direction, and directional link arrows mirror. Phone numbers and email addresses retain LTR direction. Both pages contain their complete localized text and standard links in the initial HTML.
 
 ## Interaction and accessibility
 

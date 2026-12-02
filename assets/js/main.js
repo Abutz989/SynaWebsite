@@ -36,6 +36,5 @@
     scheduled = false;
   };
   window.addEventListener("scroll", () => { if (!scheduled) { scheduled = true; requestAnimationFrame(updateNav); } }, { passive: true });
-  document.addEventListener("syna:languagechange", updateNav);
   updateNav();
 })();

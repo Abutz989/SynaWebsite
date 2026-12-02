@@ -6,7 +6,9 @@ Static, bilingual website for SYNA's human-guided robotics concept.
 Preview from this directory:
   python3 -m http.server 8080 --bind 127.0.0.1
 
-Preview the no-JavaScript fallback on port 8081:
+Preview English at / and Hebrew at /he/.
+
+Preview with JavaScript blocked using /?nojs and /he/?nojs on port 8081:
   python3 scripts/qa-server.py
 
 Content workflow:
@@ -16,8 +18,8 @@ Content workflow:
   4. Run: node scripts/check-site.mjs
   5. Test the page in English and Hebrew, including mobile navigation.
 
-The render script updates the English no-JavaScript baseline in index.html
-and versions the active CSS and scripts to prevent stale browser caches.
+The render script refreshes index.html and generates he/index.html from the
+same markup. It versions the active CSS and scripts to prevent stale caches.
 The page has no framework or package-install requirement. Node is used only
 for these maintenance scripts.
 

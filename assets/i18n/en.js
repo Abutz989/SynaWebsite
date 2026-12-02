@@ -49,6 +49,7 @@ window.SYNA_TRANSLATIONS.en = Object.freeze({
     caption: "Possible function 01",
     captionDetail: "Precision finishing and deburring",
     imageAlt: "Concept visualization of an operator guiding a robotic tool during precision finishing.",
+    assemblyImageAlt: "Concept visualization of an operator guiding a robotic gripper during precision handling and assembly.",
     howTitle: "Human judgment stays in the loop",
     howBody: "The first system is designed to support more stable and consistent execution over longer periods, reduce the physical burden of precision work, and adapt between variable tasks without the programming effort required by rigid automation."
   },

@@ -43,7 +43,7 @@ p + p { margin-top: 1rem; }
 .nav-links a { display: inline-flex; min-height: 44px; align-items: center; font-size: .95rem; color: #c5d2d8; border-bottom: 2px solid transparent; }
 .nav-links a:hover, .nav-links a.active { color: #fff; border-color: var(--cyan); }
 .lang-switch { gap: .1rem; direction: ltr; }
-.lang-btn { border: 0; background: transparent; border-radius: 3px; min-width: 44px; min-height: 44px; padding: .4rem .55rem; font-size: .875rem; color: #b0c1c9; }
+.lang-btn { display: inline-flex; align-items: center; justify-content: center; border: 0; background: transparent; border-radius: 3px; min-width: 44px; min-height: 44px; padding: .4rem .55rem; font-size: .875rem; color: #b0c1c9; }
 .lang-btn.is-active { background: #223944; color: #fff; }
 .lang-btn:hover { color: var(--cyan); }
 .nav-contact { display: flex; gap: 1.25rem; align-items: center; border-bottom: 1px solid var(--cyan); min-height: 44px; font-size: .95rem; white-space: nowrap; }
